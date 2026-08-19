@@ -1,0 +1,38 @@
+{
+    "name": "puan/tech",
+    "description": "Frontend admin template installer for Laravel with ready-to-use Blade layouts, includes, extends and public assets.",
+    "type": "composer-plugin",
+    "license": "MIT",
+    "homepage": "https://puan.tech",
+    "keywords": [
+        "laravel",
+        "admin",
+        "admin-template",
+        "blade",
+        "frontend",
+        "dashboard",
+        "scaffolding",
+        "composer-plugin"
+    ],
+    "authors": [
+        {
+            "name": "PUAN.TECH",
+            "homepage": "https://puan.tech"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "composer-plugin-api": "^2.0"
+    },
+    "require-dev": {
+        "composer/composer": "^2.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Puan\\Tech\\": "src/"
+        }
+    },
+    "extra": {
+        "class": "Puan\\Tech\\Composer\\PuanPlugin"
+    }
+}

@@ -1,0 +1,14 @@
+
+Route::get('/', function () {
+    return view('pages.Dashboard.index');
+});
+
+Route::get('/datatable', function () {
+    return view('pages.Table.datatable');
+});
+Route::get('/login', function () {
+    return view('pages.Auth.login');
+});
+Route::get('/register', function () {
+    return view('pages.Auth.register');
+});

@@ -1,0 +1,17 @@
+/vendor/
+/.idea/
+/.vscode/
+.DS_Store
+Thumbs.db
+/composer.lock
+
+# Local development
+.phpunit.result.cache
+.phpunit.cache/
+composer.phar
+
+# Temporary build/output
+/build/
+/dist/
+/tmp/
+*.log
